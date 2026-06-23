@@ -1,0 +1,849 @@
+{
+  "schemaVersion": "expense-template-options.v1",
+  "generatedAt": "2026-06-05",
+  "sourceArtifacts": [
+    "portal-discovery/mapping-sessions/2026-06-05-real-portal/inventories/priority-expense-playwright-registry.json",
+    "portal-discovery/mapping-sessions/2026-06-05-real-portal/inventories/lookup-options-and-dialogs.json",
+    "portal-discovery/mapping-sessions/2026-06-05-real-portal/screens/expense-type-completion-matrix.md",
+    "portal-discovery/mapping-sessions/2026-06-05-real-portal/screens/lookup-options-and-dialogs.md"
+  ],
+  "count": 209,
+  "values": [
+    {
+      "code": "ADP",
+      "description": "Andorran Peseta"
+    },
+    {
+      "code": "AED",
+      "description": "United Arab Emirates Dirham"
+    },
+    {
+      "code": "AFN",
+      "description": "Afghani"
+    },
+    {
+      "code": "ALL",
+      "description": "Lek"
+    },
+    {
+      "code": "AMD",
+      "description": "Armenian Dram"
+    },
+    {
+      "code": "ANG",
+      "description": "Netherlands Antilles Guilder"
+    },
+    {
+      "code": "AOA",
+      "description": "Kwanza"
+    },
+    {
+      "code": "ARS",
+      "description": "Argentine Peso"
+    },
+    {
+      "code": "ATS",
+      "description": "Schilling"
+    },
+    {
+      "code": "AUD",
+      "description": "Australian Dollar"
+    },
+    {
+      "code": "AWG",
+      "description": "Aruban Guilder"
+    },
+    {
+      "code": "AZN",
+      "description": "Azerbaijanian Manat"
+    },
+    {
+      "code": "BAM",
+      "description": "Convertible Marks"
+    },
+    {
+      "code": "BBD",
+      "description": "Barbados Dollar"
+    },
+    {
+      "code": "BDT",
+      "description": "Taka"
+    },
+    {
+      "code": "BEF",
+      "description": "Belgian Franc"
+    },
+    {
+      "code": "BGN",
+      "description": "Bulgarian LEV"
+    },
+    {
+      "code": "BHD",
+      "description": "Bahraini Dinar"
+    },
+    {
+      "code": "BIF",
+      "description": "Burundi Franc"
+    },
+    {
+      "code": "BMD",
+      "description": "Bermudian Dollar"
+    },
+    {
+      "code": "BND",
+      "description": "Brunei Dollar"
+    },
+    {
+      "code": "BOB",
+      "description": "Boliviano"
+    },
+    {
+      "code": "BOV",
+      "description": "Mvdol"
+    },
+    {
+      "code": "BRL",
+      "description": "Brazilian Real"
+    },
+    {
+      "code": "BSD",
+      "description": "Bahamian Dollar"
+    },
+    {
+      "code": "BTN",
+      "description": "Ngultrum"
+    },
+    {
+      "code": "BWP",
+      "description": "Pula"
+    },
+    {
+      "code": "BYN",
+      "description": "Belarusian Ruble"
+    },
+    {
+      "code": "BYR",
+      "description": "Belarussian Ruble"
+    },
+    {
+      "code": "BZD",
+      "description": "Belize Dollar"
+    },
+    {
+      "code": "CAD",
+      "description": "Canadian Dollar"
+    },
+    {
+      "code": "CDF",
+      "description": "Franc Congolais"
+    },
+    {
+      "code": "CHE",
+      "description": "WIR Euro"
+    },
+    {
+      "code": "CHF",
+      "description": "Swiss Franc"
+    },
+    {
+      "code": "CHW",
+      "description": "WIR Franc"
+    },
+    {
+      "code": "CLF",
+      "description": "Unidades de fomento"
+    },
+    {
+      "code": "CLP",
+      "description": "Chilean Peso"
+    },
+    {
+      "code": "CNY",
+      "description": "Yuan Renminbi"
+    },
+    {
+      "code": "COP",
+      "description": "Colombian Peso"
+    },
+    {
+      "code": "COU",
+      "description": "Unidad de Valor Real"
+    },
+    {
+      "code": "CRC",
+      "description": "Costa Rican Colon"
+    },
+    {
+      "code": "CUC",
+      "description": "Peso Convertible"
+    },
+    {
+      "code": "CUP",
+      "description": "Cuban Peso"
+    },
+    {
+      "code": "CVE",
+      "description": "Cape Verde Escudo"
+    },
+    {
+      "code": "CZK",
+      "description": "Czech Koruna"
+    },
+    {
+      "code": "DEM",
+      "description": "Deutsche Mark"
+    },
+    {
+      "code": "DJF",
+      "description": "Djibouti Franc"
+    },
+    {
+      "code": "DKK",
+      "description": "Danish Krone"
+    },
+    {
+      "code": "DOP",
+      "description": "Dominican Peso"
+    },
+    {
+      "code": "DZD",
+      "description": "Algerian Dinar"
+    },
+    {
+      "code": "EEK",
+      "description": "Kroon"
+    },
+    {
+      "code": "EGP",
+      "description": "Egyptian Pound"
+    },
+    {
+      "code": "ERN",
+      "description": "Nakfa"
+    },
+    {
+      "code": "ESP",
+      "description": "Spanish Peseta"
+    },
+    {
+      "code": "ETB",
+      "description": "Ethiopian Birr"
+    },
+    {
+      "code": "EUR",
+      "description": "euro"
+    },
+    {
+      "code": "FIM",
+      "description": "Markka"
+    },
+    {
+      "code": "FJD",
+      "description": "Fiji Dollar"
+    },
+    {
+      "code": "FKP",
+      "description": "Falklands Isl. Pound"
+    },
+    {
+      "code": "FRF",
+      "description": "French Franc"
+    },
+    {
+      "code": "GBP",
+      "description": "Pound Sterling"
+    },
+    {
+      "code": "GEL",
+      "description": "Lari"
+    },
+    {
+      "code": "GHS",
+      "description": "Cedi"
+    },
+    {
+      "code": "GIP",
+      "description": "Gibraltar Pound"
+    },
+    {
+      "code": "GMD",
+      "description": "Dalasi"
+    },
+    {
+      "code": "GNF",
+      "description": "Guinea Franc"
+    },
+    {
+      "code": "GRD",
+      "description": "Drachma"
+    },
+    {
+      "code": "GTQ",
+      "description": "Quetzal"
+    },
+    {
+      "code": "GWP",
+      "description": "Guinea-Bissau Peso"
+    },
+    {
+      "code": "GYD",
+      "description": "Guyana Dollar"
+    },
+    {
+      "code": "HKD",
+      "description": "Hong Kong Dollar"
+    },
+    {
+      "code": "HNL",
+      "description": "Lempira"
+    },
+    {
+      "code": "HRK",
+      "description": "Kuna"
+    },
+    {
+      "code": "HTG",
+      "description": "Gourde"
+    },
+    {
+      "code": "HUF",
+      "description": "Forint"
+    },
+    {
+      "code": "IDR",
+      "description": "Rupiah"
+    },
+    {
+      "code": "IEP",
+      "description": "Irish Pound"
+    },
+    {
+      "code": "ILS",
+      "description": "New Israeli Sheqel"
+    },
+    {
+      "code": "INR",
+      "description": "Indian Rupee"
+    },
+    {
+      "code": "IQD",
+      "description": "Iraqi Dinar"
+    },
+    {
+      "code": "IRR",
+      "description": "Iranian Rial"
+    },
+    {
+      "code": "ISK",
+      "description": "Iceland Krona"
+    },
+    {
+      "code": "ITL",
+      "description": "Italian Lira"
+    },
+    {
+      "code": "JMD",
+      "description": "Jamaican Dollar"
+    },
+    {
+      "code": "JOD",
+      "description": "Jordanian Dinar"
+    },
+    {
+      "code": "JPY",
+      "description": "Yen"
+    },
+    {
+      "code": "KES",
+      "description": "Kenyan Shilling"
+    },
+    {
+      "code": "KGS",
+      "description": "Som"
+    },
+    {
+      "code": "KHR",
+      "description": "Riel"
+    },
+    {
+      "code": "KMF",
+      "description": "Comoro Franc"
+    },
+    {
+      "code": "KPW",
+      "description": "North Korean Won"
+    },
+    {
+      "code": "KRW",
+      "description": "Won"
+    },
+    {
+      "code": "KWD",
+      "description": "Kuwaiti Dinar"
+    },
+    {
+      "code": "KYD",
+      "description": "Cayman Islands dollar"
+    },
+    {
+      "code": "KZT",
+      "description": "Tenge"
+    },
+    {
+      "code": "LAK",
+      "description": "Kip"
+    },
+    {
+      "code": "LBP",
+      "description": "Lebanese Pound"
+    },
+    {
+      "code": "LKR",
+      "description": "Sri Lanka Rupee"
+    },
+    {
+      "code": "LRD",
+      "description": "Liberian Dollar"
+    },
+    {
+      "code": "LSL",
+      "description": "Loti"
+    },
+    {
+      "code": "LTL",
+      "description": "Lithuanian Litas"
+    },
+    {
+      "code": "LUF",
+      "description": "Luxembourg Franc"
+    },
+    {
+      "code": "LVL",
+      "description": "Latvian Lats"
+    },
+    {
+      "code": "LYD",
+      "description": "Libyan Dinar"
+    },
+    {
+      "code": "MAD",
+      "description": "Moroccan Dirham"
+    },
+    {
+      "code": "MDL",
+      "description": "Moldovan Leu"
+    },
+    {
+      "code": "MGA",
+      "description": "Ariary"
+    },
+    {
+      "code": "MKD",
+      "description": "Denar"
+    },
+    {
+      "code": "MMK",
+      "description": "Kyat"
+    },
+    {
+      "code": "MNT",
+      "description": "Tugrik"
+    },
+    {
+      "code": "MOP",
+      "description": "Pataca"
+    },
+    {
+      "code": "MRO",
+      "description": "Ouguiya"
+    },
+    {
+      "code": "MRU",
+      "description": "Ouguiya"
+    },
+    {
+      "code": "MUR",
+      "description": "Mauritius Rupee"
+    },
+    {
+      "code": "MVR",
+      "description": "Rufiyaa"
+    },
+    {
+      "code": "MWK",
+      "description": "Malawian Kwacha"
+    },
+    {
+      "code": "MXN",
+      "description": "Mexican Peso"
+    },
+    {
+      "code": "MXV",
+      "description": "Mexican UDI"
+    },
+    {
+      "code": "MYR",
+      "description": "Malaysian Ringgit"
+    },
+    {
+      "code": "MZN",
+      "description": "Metical"
+    },
+    {
+      "code": "NAD",
+      "description": "Namibia Dollar"
+    },
+    {
+      "code": "NGN",
+      "description": "Naira"
+    },
+    {
+      "code": "NIO",
+      "description": "Cordoba Oro"
+    },
+    {
+      "code": "NLG",
+      "description": "Netherlands Guilder"
+    },
+    {
+      "code": "NOK",
+      "description": "Norwegian Krone"
+    },
+    {
+      "code": "NPR",
+      "description": "Nepalese Rupee"
+    },
+    {
+      "code": "NZD",
+      "description": "New Zealand Dollar"
+    },
+    {
+      "code": "OMR",
+      "description": "Rial Omani"
+    },
+    {
+      "code": "PAB",
+      "description": "Balboa"
+    },
+    {
+      "code": "PEN",
+      "description": "Nuevo Sol"
+    },
+    {
+      "code": "PGK",
+      "description": "Kina"
+    },
+    {
+      "code": "PHP",
+      "description": "Philippine Peso"
+    },
+    {
+      "code": "PKR",
+      "description": "Pakistan Rupee"
+    },
+    {
+      "code": "PLN",
+      "description": "Zloty"
+    },
+    {
+      "code": "PTE",
+      "description": "Portuguese Escudo"
+    },
+    {
+      "code": "PYG",
+      "description": "Guarani"
+    },
+    {
+      "code": "QAR",
+      "description": "Qatari Rial"
+    },
+    {
+      "code": "RON",
+      "description": "New Romanian Leu"
+    },
+    {
+      "code": "RSD",
+      "description": "Serbian Dinar"
+    },
+    {
+      "code": "RUB",
+      "description": "Russian Ruble"
+    },
+    {
+      "code": "RWF",
+      "description": "Rwanda Franc"
+    },
+    {
+      "code": "SAR",
+      "description": "Saudi Riyal"
+    },
+    {
+      "code": "SBD",
+      "description": "Solomon Islands"
+    },
+    {
+      "code": "SCR",
+      "description": "Seychelles Rupee"
+    },
+    {
+      "code": "SDG",
+      "description": "Sudanese Dinar"
+    },
+    {
+      "code": "SEK",
+      "description": "Swedish Krona"
+    },
+    {
+      "code": "SGD",
+      "description": "Singapore Dollar"
+    },
+    {
+      "code": "SHP",
+      "description": "St Helena Pound"
+    },
+    {
+      "code": "SKK",
+      "description": "Slovak Koruna"
+    },
+    {
+      "code": "SLE",
+      "description": "Sierra Leonean Leone"
+    },
+    {
+      "code": "SLL",
+      "description": "Leone"
+    },
+    {
+      "code": "SOS",
+      "description": "Somali Shilling"
+    },
+    {
+      "code": "SRD",
+      "description": "Surinam Dollar"
+    },
+    {
+      "code": "SSP",
+      "description": "South Sudanese Pound"
+    },
+    {
+      "code": "STD",
+      "description": "Dobra"
+    },
+    {
+      "code": "STN",
+      "description": "Dobra"
+    },
+    {
+      "code": "SVC",
+      "description": "El Salvador Colon"
+    },
+    {
+      "code": "SYP",
+      "description": "Syrian Pound"
+    },
+    {
+      "code": "SZL",
+      "description": "Lilangeni"
+    },
+    {
+      "code": "THB",
+      "description": "Baht"
+    },
+    {
+      "code": "TJS",
+      "description": "Somoni"
+    },
+    {
+      "code": "TMM",
+      "description": "Manat"
+    },
+    {
+      "code": "TMT",
+      "description": "Turkmenistan New Manat"
+    },
+    {
+      "code": "TND",
+      "description": "Tunisian Dinar"
+    },
+    {
+      "code": "TOP",
+      "description": "Pa'anga"
+    },
+    {
+      "code": "TPE",
+      "description": "Timor Escudo"
+    },
+    {
+      "code": "TRY",
+      "description": "New Turkish Lira"
+    },
+    {
+      "code": "TTD",
+      "description": "Trinidad Dollar"
+    },
+    {
+      "code": "TWD",
+      "description": "New Taiwan Dollar"
+    },
+    {
+      "code": "TZS",
+      "description": "Tanzanian Shilling"
+    },
+    {
+      "code": "UAH",
+      "description": "Hryvnia"
+    },
+    {
+      "code": "UGX",
+      "description": "Uganda Shilling"
+    },
+    {
+      "code": "USD",
+      "description": "US Dollar"
+    },
+    {
+      "code": "USN",
+      "description": "US Dollar (Next day)"
+    },
+    {
+      "code": "USS",
+      "description": "US Dollar (Same day)"
+    },
+    {
+      "code": "UYI",
+      "description": "Uruguay Peso Unidad Indexada"
+    },
+    {
+      "code": "UYU",
+      "description": "Peso Uruguayo"
+    },
+    {
+      "code": "UYW",
+      "description": "Unidad Previsional"
+    },
+    {
+      "code": "UZS",
+      "description": "Uzbekistan Sum"
+    },
+    {
+      "code": "VED",
+      "description": "Bolivar Soberano"
+    },
+    {
+      "code": "VEF",
+      "description": "Bolivar Fuerte"
+    },
+    {
+      "code": "VES",
+      "description": "Bolivar Soberano"
+    },
+    {
+      "code": "VND",
+      "description": "Dong"
+    },
+    {
+      "code": "VUV",
+      "description": "Vatu"
+    },
+    {
+      "code": "WST",
+      "description": "Tala"
+    },
+    {
+      "code": "XAF",
+      "description": "CFA Franc BEAC"
+    },
+    {
+      "code": "XAG",
+      "description": "Silver"
+    },
+    {
+      "code": "XAU",
+      "description": "GOLD"
+    },
+    {
+      "code": "XBA",
+      "description": "European Composite Unit"
+    },
+    {
+      "code": "XBB",
+      "description": "European Monetary Unit"
+    },
+    {
+      "code": "XBC",
+      "description": "European Unit of Account 9"
+    },
+    {
+      "code": "XBD",
+      "description": "European Unit of Account 17"
+    },
+    {
+      "code": "XCD",
+      "description": "East Caribbean Dollar"
+    },
+    {
+      "code": "XDR",
+      "description": "SDR"
+    },
+    {
+      "code": "XFO",
+      "description": "Gold-Franc"
+    },
+    {
+      "code": "XFU",
+      "description": "UIC-Franc"
+    },
+    {
+      "code": "XOF",
+      "description": "CFA Franc BCEAO"
+    },
+    {
+      "code": "XPD",
+      "description": "Palladium"
+    },
+    {
+      "code": "XPF",
+      "description": "CFP Franc"
+    },
+    {
+      "code": "XPT",
+      "description": "Platinum"
+    },
+    {
+      "code": "XSU",
+      "description": "Sucre"
+    },
+    {
+      "code": "XTS",
+      "description": "For Testing Purposes"
+    },
+    {
+      "code": "XUA",
+      "description": "ADB Unit of Account"
+    },
+    {
+      "code": "XXX",
+      "description": "Non Currency Transaction"
+    },
+    {
+      "code": "YER",
+      "description": "Yemeni Rial"
+    },
+    {
+      "code": "ZAR",
+      "description": "Rand"
+    },
+    {
+      "code": "ZMK",
+      "description": "Zambian Kwacha"
+    },
+    {
+      "code": "ZMW",
+      "description": "Zambian Kwacha"
+    },
+    {
+      "code": "ZWD",
+      "description": "Zimbabwe Dollar"
+    }
+  ]
+}

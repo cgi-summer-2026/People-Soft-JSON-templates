@@ -1,0 +1,337 @@
+{
+  "schemaVersion": "expense-template.v1",
+  "generatedAt": "2026-06-05",
+  "sourceArtifacts": [
+    "portal-discovery/mapping-sessions/2026-06-05-real-portal/inventories/priority-expense-playwright-registry.json",
+    "portal-discovery/mapping-sessions/2026-06-05-real-portal/inventories/lookup-options-and-dialogs.json",
+    "portal-discovery/mapping-sessions/2026-06-05-real-portal/screens/expense-type-completion-matrix.md",
+    "portal-discovery/mapping-sessions/2026-06-05-real-portal/screens/lookup-options-and-dialogs.md"
+  ],
+  "expenseType": "Professional Exam Fees",
+  "slug": "professional-exam-fees",
+  "traits": [
+    "commonDetailOnly"
+  ],
+  "staticSection": {
+    "description": "Fields present for every mapped expense type.",
+    "fields": [
+      {
+        "key": "report.businessPurpose",
+        "label": "Business Purpose",
+        "dataPath": "report.businessPurpose",
+        "valueType": "enum",
+        "required": true,
+        "recommended": false,
+        "defaultValue": "-Expense Report",
+        "optionsRef": "../options/business-purposes.json",
+        "portalFieldKey": "header.businessPurpose",
+        "notes": "Portal select id EX_SHEET_HDR_BUSINESS_PURPOSE."
+      },
+      {
+        "key": "report.description",
+        "label": "Report Description",
+        "dataPath": "report.description",
+        "valueType": "string",
+        "required": true,
+        "recommended": false,
+        "portalFieldKey": "header.reportDescription",
+        "sourceHint": "User-entered report-level summary, or generated from receipt batch."
+      },
+      {
+        "key": "report.defaultLocation",
+        "label": "Default Location",
+        "dataPath": "report.defaultLocation",
+        "valueType": "locationCodeOrDescription",
+        "required": true,
+        "recommended": false,
+        "optionsRef": "../options/locations.json",
+        "portalFieldKey": "header.defaultLocation",
+        "notes": "Can be typed or selected via PeopleSoft lookup."
+      },
+      {
+        "key": "expense.date",
+        "label": "Date",
+        "dataPath": "expense.date",
+        "valueType": "date",
+        "required": true,
+        "recommended": false,
+        "format": "MM/DD/YYYY",
+        "portalFieldKey": "line.date",
+        "sourceHint": "Receipt transaction date."
+      },
+      {
+        "key": "expense.expenseType",
+        "label": "Expense Type",
+        "dataPath": "expense.expenseType",
+        "valueType": "enum",
+        "required": true,
+        "recommended": false,
+        "optionsRef": "../options/expense-types.json",
+        "portalFieldKey": "line.expenseType",
+        "notes": "Set to this template's expenseType by default."
+      },
+      {
+        "key": "expense.description",
+        "label": "Description",
+        "dataPath": "expense.description",
+        "valueType": "string",
+        "required": true,
+        "recommended": false,
+        "maxLength": 254,
+        "portalFieldKey": "line.description",
+        "sourceHint": "Merchant, trip purpose, event name, or user-entered description."
+      },
+      {
+        "key": "expense.paymentType",
+        "label": "Payment Type",
+        "dataPath": "expense.paymentType",
+        "valueType": "enum",
+        "required": true,
+        "recommended": false,
+        "optionsRef": "../options/payment-types.json",
+        "portalFieldKey": "line.paymentType"
+      },
+      {
+        "key": "expense.amount",
+        "label": "Amount",
+        "dataPath": "expense.amount",
+        "valueType": "decimal",
+        "required": true,
+        "recommended": false,
+        "portalFieldKey": "line.amount",
+        "sourceHint": "Receipt total for the selected expense line."
+      },
+      {
+        "key": "expense.currency",
+        "label": "Currency",
+        "dataPath": "expense.currency",
+        "valueType": "currencyCode",
+        "required": true,
+        "recommended": false,
+        "defaultValue": "CAD",
+        "optionsRef": "../options/currencies.json",
+        "portalFieldKey": "line.currency"
+      },
+      {
+        "key": "details.billingType",
+        "label": "Billing Type",
+        "dataPath": "details.billingType",
+        "valueType": "enum",
+        "required": true,
+        "recommended": false,
+        "optionsRef": "../options/billing-types.json",
+        "portalFieldKey": "detail.billingType"
+      },
+      {
+        "key": "details.location",
+        "label": "Location",
+        "dataPath": "details.location",
+        "valueType": "locationCodeOrDescription",
+        "required": true,
+        "recommended": false,
+        "optionsRef": "../options/locations.json",
+        "portalFieldKey": "detail.location"
+      },
+      {
+        "key": "details.artificialIntelligence",
+        "label": "Artificial Intelligence",
+        "dataPath": "details.artificialIntelligence",
+        "valueType": "enum",
+        "required": true,
+        "recommended": false,
+        "defaultValue": "No",
+        "optionsRef": "../options/yes-no.json",
+        "portalFieldKey": "detail.artificialIntelligence"
+      },
+      {
+        "key": "details.businessDevelopment",
+        "label": "Business Development",
+        "dataPath": "details.businessDevelopment",
+        "valueType": "enum",
+        "required": true,
+        "recommended": false,
+        "defaultValue": "No",
+        "optionsRef": "../options/yes-no.json",
+        "portalFieldKey": "detail.businessDevelopment"
+      },
+      {
+        "key": "details.exchangeRate",
+        "label": "Exchange Rate",
+        "dataPath": "details.exchangeRate",
+        "valueType": "decimal",
+        "required": true,
+        "recommended": false,
+        "defaultValue": "1.00000000",
+        "portalFieldKey": "detail.exchangeRate"
+      },
+      {
+        "key": "flags.defaultRate",
+        "label": "Default Rate",
+        "dataPath": "flags.defaultRate",
+        "valueType": "boolean",
+        "required": false,
+        "recommended": false,
+        "defaultValue": true,
+        "portalFieldKey": "vat.defaultRate"
+      },
+      {
+        "key": "flags.nonReimbursable",
+        "label": "Non-Reimbursable",
+        "dataPath": "flags.nonReimbursable",
+        "valueType": "boolean",
+        "required": false,
+        "recommended": false,
+        "defaultValue": false,
+        "portalFieldKey": "detail.nonReimbursable"
+      },
+      {
+        "key": "flags.noReceipt",
+        "label": "No Receipt",
+        "dataPath": "flags.noReceipt",
+        "valueType": "boolean",
+        "required": false,
+        "recommended": false,
+        "defaultValue": false,
+        "portalFieldKey": "detail.noReceipt"
+      },
+      {
+        "key": "flags.noVatReceipt",
+        "label": "No VAT Receipt",
+        "dataPath": "flags.noVatReceipt",
+        "valueType": "boolean",
+        "required": false,
+        "recommended": false,
+        "defaultValue": false,
+        "portalFieldKey": "detail.noVatReceipt"
+      },
+      {
+        "key": "flags.taxableBenefit",
+        "label": "Taxable Benefit",
+        "dataPath": "flags.taxableBenefit",
+        "valueType": "boolean",
+        "required": false,
+        "recommended": false,
+        "defaultValue": false,
+        "portalFieldKey": "detail.taxableBenefit"
+      },
+      {
+        "key": "tax.overrideVatAmount",
+        "label": "Override VAT",
+        "dataPath": "tax.overrideVatAmount",
+        "valueType": "decimal",
+        "required": false,
+        "recommended": false,
+        "portalFieldKey": "vat.overrideVat"
+      },
+      {
+        "key": "attachments.receiptFiles",
+        "label": "Receipt Files",
+        "dataPath": "attachments.receiptFiles",
+        "valueType": "array:fileReference",
+        "required": false,
+        "recommended": true,
+        "portalActionKey": "header.attachments",
+        "notes": "Portal upload was mapped but not exercised. No file is uploaded without explicit user action."
+      },
+      {
+        "key": "accounting.project",
+        "label": "Project",
+        "dataPath": "accounting.project",
+        "valueType": "string",
+        "required": false,
+        "recommended": false,
+        "portalFieldKey": "accounting.project"
+      },
+      {
+        "key": "accounting.activity",
+        "label": "Activity",
+        "dataPath": "accounting.activity",
+        "valueType": "string",
+        "required": false,
+        "recommended": false,
+        "portalFieldKey": "accounting.activity"
+      }
+    ]
+  },
+  "variableSection": {
+    "description": "Fields/actions that differ for this specific expense type.",
+    "fragments": [],
+    "fieldOverrides": {},
+    "fields": []
+  },
+  "receiptJsonTemplate": {
+    "report": {
+      "businessPurpose": "-Expense Report",
+      "description": null,
+      "defaultLocation": null
+    },
+    "expense": {
+      "date": null,
+      "expenseType": "Professional Exam Fees",
+      "description": null,
+      "paymentType": null,
+      "amount": null,
+      "currency": "CAD"
+    },
+    "details": {
+      "billingType": null,
+      "location": null,
+      "artificialIntelligence": "No",
+      "businessDevelopment": "No",
+      "exchangeRate": "1.00000000"
+    },
+    "flags": {
+      "defaultRate": true,
+      "nonReimbursable": false,
+      "noReceipt": false,
+      "noVatReceipt": false,
+      "taxableBenefit": false
+    },
+    "tax": {
+      "overrideVatAmount": null
+    },
+    "attachments": {
+      "receiptFiles": []
+    },
+    "accounting": {
+      "project": null,
+      "activity": null
+    }
+  },
+  "automationHints": {
+    "frameSelector": "iframe#main_target_win0",
+    "portalFieldKeys": [
+      "header.businessPurpose",
+      "header.reportDescription",
+      "header.defaultLocation",
+      "line.date",
+      "line.expenseType",
+      "line.description",
+      "line.paymentType",
+      "line.amount",
+      "line.currency",
+      "detail.billingType",
+      "detail.location",
+      "detail.artificialIntelligence",
+      "detail.businessDevelopment",
+      "detail.exchangeRate",
+      "vat.defaultRate",
+      "detail.nonReimbursable",
+      "detail.noReceipt",
+      "detail.noVatReceipt",
+      "detail.taxableBenefit",
+      "vat.overrideVat",
+      "accounting.project",
+      "accounting.activity"
+    ],
+    "portalActionKeys": [
+      "header.attachments"
+    ]
+  },
+  "validationStatus": {
+    "fieldShape": "captured",
+    "requiredMarkers": "visible-hints-captured",
+    "serverValidationMessages": "not-captured",
+    "filledSample": "not-captured"
+  }
+}

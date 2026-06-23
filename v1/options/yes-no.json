@@ -1,0 +1,15 @@
+{
+  "schemaVersion": "expense-template-options.v1",
+  "generatedAt": "2026-06-05",
+  "sourceArtifacts": [
+    "portal-discovery/mapping-sessions/2026-06-05-real-portal/inventories/priority-expense-playwright-registry.json",
+    "portal-discovery/mapping-sessions/2026-06-05-real-portal/inventories/lookup-options-and-dialogs.json",
+    "portal-discovery/mapping-sessions/2026-06-05-real-portal/screens/expense-type-completion-matrix.md",
+    "portal-discovery/mapping-sessions/2026-06-05-real-portal/screens/lookup-options-and-dialogs.md"
+  ],
+  "count": 2,
+  "values": [
+    "No",
+    "Yes"
+  ]
+}

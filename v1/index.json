@@ -1,0 +1,632 @@
+{
+  "schemaVersion": "expense-template-index.v1",
+  "generatedAt": "2026-06-05",
+  "sourceArtifacts": [
+    "portal-discovery/mapping-sessions/2026-06-05-real-portal/inventories/priority-expense-playwright-registry.json",
+    "portal-discovery/mapping-sessions/2026-06-05-real-portal/inventories/lookup-options-and-dialogs.json",
+    "portal-discovery/mapping-sessions/2026-06-05-real-portal/screens/expense-type-completion-matrix.md",
+    "portal-discovery/mapping-sessions/2026-06-05-real-portal/screens/lookup-options-and-dialogs.md"
+  ],
+  "counts": {
+    "expenseTypes": 49,
+    "currencies": 209,
+    "locations": 298
+  },
+  "staticFieldKeys": [
+    "report.businessPurpose",
+    "report.description",
+    "report.defaultLocation",
+    "expense.date",
+    "expense.expenseType",
+    "expense.description",
+    "expense.paymentType",
+    "expense.amount",
+    "expense.currency",
+    "details.billingType",
+    "details.location",
+    "details.artificialIntelligence",
+    "details.businessDevelopment",
+    "details.exchangeRate",
+    "flags.defaultRate",
+    "flags.nonReimbursable",
+    "flags.noReceipt",
+    "flags.noVatReceipt",
+    "flags.taxableBenefit",
+    "tax.overrideVatAmount",
+    "attachments.receiptFiles",
+    "accounting.project",
+    "accounting.activity"
+  ],
+  "fragments": {
+    "staticEveryExpenseType": {
+      "description": "Fields observed across every mapped expense type. Required flags are based on visible PeopleSoft hints and captured field shape, not final server-side validation.",
+      "fieldKeys": [
+        "report.businessPurpose",
+        "report.description",
+        "report.defaultLocation",
+        "expense.date",
+        "expense.expenseType",
+        "expense.description",
+        "expense.paymentType",
+        "expense.amount",
+        "expense.currency",
+        "details.billingType",
+        "details.location",
+        "details.artificialIntelligence",
+        "details.businessDevelopment",
+        "details.exchangeRate",
+        "flags.defaultRate",
+        "flags.nonReimbursable",
+        "flags.noReceipt",
+        "flags.noVatReceipt",
+        "flags.taxableBenefit",
+        "tax.overrideVatAmount",
+        "attachments.receiptFiles",
+        "accounting.project",
+        "accounting.activity"
+      ],
+      "fieldOverrides": {}
+    },
+    "carbonExtension": {
+      "description": "Adds Carbon Emission Type.",
+      "fieldKeys": [
+        "carbon.emissionType"
+      ],
+      "fieldOverrides": {}
+    },
+    "mileageExtension": {
+      "description": "Adds Kilometers and relabels the shared Location field as Destination Location.",
+      "fieldKeys": [
+        "mileage.kilometers"
+      ],
+      "fieldOverrides": {
+        "details.location": {
+          "label": "Destination Location",
+          "dataPath": "details.destinationLocation"
+        }
+      }
+    },
+    "hotelExtension": {
+      "description": "Adds Number of Nights and optional hotel itemization wizard data.",
+      "fieldKeys": [
+        "hotel.numberOfNights",
+        "hotel.itemization"
+      ],
+      "fieldOverrides": {}
+    },
+    "attendeesExtension": {
+      "description": "Adds optional attendee list for meal-style expense types.",
+      "fieldKeys": [
+        "attendees.list"
+      ],
+      "fieldOverrides": {}
+    }
+  },
+  "templates": [
+    {
+      "expenseType": "Advertise. & Marketing Exp",
+      "slug": "advertise-and-marketing-exp",
+      "traits": [
+        "commonDetailOnly"
+      ],
+      "variableFragments": [],
+      "path": "templates/advertise-and-marketing-exp.json",
+      "requiredFieldCount": 14
+    },
+    {
+      "expenseType": "Airfare",
+      "slug": "airfare",
+      "traits": [
+        "carbonEmissionType"
+      ],
+      "variableFragments": [
+        "carbonExtension"
+      ],
+      "path": "templates/airfare.json",
+      "requiredFieldCount": 15
+    },
+    {
+      "expenseType": "Airfare International",
+      "slug": "airfare-international",
+      "traits": [
+        "carbonEmissionType"
+      ],
+      "variableFragments": [
+        "carbonExtension"
+      ],
+      "path": "templates/airfare-international.json",
+      "requiredFieldCount": 15
+    },
+    {
+      "expenseType": "Airfare to and in US",
+      "slug": "airfare-to-and-in-us",
+      "traits": [
+        "carbonEmissionType"
+      ],
+      "variableFragments": [
+        "carbonExtension"
+      ],
+      "path": "templates/airfare-to-and-in-us.json",
+      "requiredFieldCount": 15
+    },
+    {
+      "expenseType": "Annual medical exam executive",
+      "slug": "annual-medical-exam-executive",
+      "traits": [
+        "commonDetailOnly"
+      ],
+      "variableFragments": [],
+      "path": "templates/annual-medical-exam-executive.json",
+      "requiredFieldCount": 14
+    },
+    {
+      "expenseType": "Books / Magazines",
+      "slug": "books-magazines",
+      "traits": [
+        "commonDetailOnly"
+      ],
+      "variableFragments": [],
+      "path": "templates/books-magazines.json",
+      "requiredFieldCount": 14
+    },
+    {
+      "expenseType": "Canadian KM Adjustment",
+      "slug": "canadian-km-adjustment",
+      "traits": [
+        "carbonEmissionType",
+        "kilometers",
+        "destinationLocation"
+      ],
+      "variableFragments": [
+        "carbonExtension",
+        "mileageExtension"
+      ],
+      "path": "templates/canadian-km-adjustment.json",
+      "requiredFieldCount": 16
+    },
+    {
+      "expenseType": "Car Rental",
+      "slug": "car-rental",
+      "traits": [
+        "carbonEmissionType"
+      ],
+      "variableFragments": [
+        "carbonExtension"
+      ],
+      "path": "templates/car-rental.json",
+      "requiredFieldCount": 15
+    },
+    {
+      "expenseType": "Car Rental < 30 days",
+      "slug": "car-rental-30-days",
+      "traits": [
+        "carbonEmissionType"
+      ],
+      "variableFragments": [
+        "carbonExtension"
+      ],
+      "path": "templates/car-rental-30-days.json",
+      "requiredFieldCount": 15
+    },
+    {
+      "expenseType": "Catering (Billable)",
+      "slug": "catering-billable",
+      "traits": [
+        "commonDetailOnly"
+      ],
+      "variableFragments": [],
+      "path": "templates/catering-billable.json",
+      "requiredFieldCount": 14
+    },
+    {
+      "expenseType": "Catering (Non Billable)",
+      "slug": "catering-non-billable",
+      "traits": [
+        "commonDetailOnly"
+      ],
+      "variableFragments": [],
+      "path": "templates/catering-non-billable.json",
+      "requiredFieldCount": 14
+    },
+    {
+      "expenseType": "Company Car Exp No Fuel",
+      "slug": "company-car-exp-no-fuel",
+      "traits": [
+        "commonDetailOnly"
+      ],
+      "variableFragments": [],
+      "path": "templates/company-car-exp-no-fuel.json",
+      "requiredFieldCount": 14
+    },
+    {
+      "expenseType": "Donations",
+      "slug": "donations",
+      "traits": [
+        "commonDetailOnly"
+      ],
+      "variableFragments": [],
+      "path": "templates/donations.json",
+      "requiredFieldCount": 14
+    },
+    {
+      "expenseType": "Dues & Subscriptions",
+      "slug": "dues-and-subscriptions",
+      "traits": [
+        "commonDetailOnly"
+      ],
+      "variableFragments": [],
+      "path": "templates/dues-and-subscriptions.json",
+      "requiredFieldCount": 14
+    },
+    {
+      "expenseType": "Entertainment (Billable)",
+      "slug": "entertainment-billable",
+      "traits": [
+        "commonDetailOnly"
+      ],
+      "variableFragments": [],
+      "path": "templates/entertainment-billable.json",
+      "requiredFieldCount": 14
+    },
+    {
+      "expenseType": "Entertainment - Client",
+      "slug": "entertainment-client",
+      "traits": [
+        "commonDetailOnly"
+      ],
+      "variableFragments": [],
+      "path": "templates/entertainment-client.json",
+      "requiredFieldCount": 14
+    },
+    {
+      "expenseType": "Exhibitions, Conferences",
+      "slug": "exhibitions-conferences",
+      "traits": [
+        "commonDetailOnly"
+      ],
+      "variableFragments": [],
+      "path": "templates/exhibitions-conferences.json",
+      "requiredFieldCount": 14
+    },
+    {
+      "expenseType": "Expense Allowance",
+      "slug": "expense-allowance",
+      "traits": [
+        "commonDetailOnly"
+      ],
+      "variableFragments": [],
+      "path": "templates/expense-allowance.json",
+      "requiredFieldCount": 14
+    },
+    {
+      "expenseType": "Freight",
+      "slug": "freight",
+      "traits": [
+        "commonDetailOnly"
+      ],
+      "variableFragments": [],
+      "path": "templates/freight.json",
+      "requiredFieldCount": 14
+    },
+    {
+      "expenseType": "Fuel",
+      "slug": "fuel",
+      "traits": [
+        "carbonEmissionType"
+      ],
+      "variableFragments": [
+        "carbonExtension"
+      ],
+      "path": "templates/fuel.json",
+      "requiredFieldCount": 15
+    },
+    {
+      "expenseType": "Fuel Allowance",
+      "slug": "fuel-allowance",
+      "traits": [
+        "carbonEmissionType"
+      ],
+      "variableFragments": [
+        "carbonExtension"
+      ],
+      "path": "templates/fuel-allowance.json",
+      "requiredFieldCount": 15
+    },
+    {
+      "expenseType": "Gifts Internal",
+      "slug": "gifts-internal",
+      "traits": [
+        "commonDetailOnly"
+      ],
+      "variableFragments": [],
+      "path": "templates/gifts-internal.json",
+      "requiredFieldCount": 14
+    },
+    {
+      "expenseType": "Gifts Internal No VAT",
+      "slug": "gifts-internal-no-vat",
+      "traits": [
+        "commonDetailOnly"
+      ],
+      "variableFragments": [],
+      "path": "templates/gifts-internal-no-vat.json",
+      "requiredFieldCount": 14
+    },
+    {
+      "expenseType": "Hotel/Lodging",
+      "slug": "hotel-lodging",
+      "traits": [
+        "numberOfNights",
+        "hotelWizard"
+      ],
+      "variableFragments": [
+        "hotelExtension"
+      ],
+      "path": "templates/hotel-lodging.json",
+      "requiredFieldCount": 15
+    },
+    {
+      "expenseType": "KM / Mileage",
+      "slug": "km-mileage",
+      "traits": [
+        "kilometers",
+        "carbonEmissionType",
+        "destinationLocation"
+      ],
+      "variableFragments": [
+        "carbonExtension",
+        "mileageExtension"
+      ],
+      "path": "templates/km-mileage.json",
+      "requiredFieldCount": 16
+    },
+    {
+      "expenseType": "Land Transportation",
+      "slug": "land-transportation",
+      "traits": [
+        "carbonEmissionType"
+      ],
+      "variableFragments": [
+        "carbonExtension"
+      ],
+      "path": "templates/land-transportation.json",
+      "requiredFieldCount": 15
+    },
+    {
+      "expenseType": "Laundry",
+      "slug": "laundry",
+      "traits": [
+        "commonDetailOnly"
+      ],
+      "variableFragments": [],
+      "path": "templates/laundry.json",
+      "requiredFieldCount": 14
+    },
+    {
+      "expenseType": "Lodging Allowance",
+      "slug": "lodging-allowance",
+      "traits": [
+        "commonDetailOnly"
+      ],
+      "variableFragments": [],
+      "path": "templates/lodging-allowance.json",
+      "requiredFieldCount": 14
+    },
+    {
+      "expenseType": "Market Research",
+      "slug": "market-research",
+      "traits": [
+        "commonDetailOnly"
+      ],
+      "variableFragments": [],
+      "path": "templates/market-research.json",
+      "requiredFieldCount": 14
+    },
+    {
+      "expenseType": "Meals",
+      "slug": "meals",
+      "traits": [
+        "attendees"
+      ],
+      "variableFragments": [
+        "attendeesExtension"
+      ],
+      "path": "templates/meals.json",
+      "requiredFieldCount": 14
+    },
+    {
+      "expenseType": "Meals Allowance (Billable)",
+      "slug": "meals-allowance-billable",
+      "traits": [
+        "commonDetailOnly"
+      ],
+      "variableFragments": [],
+      "path": "templates/meals-allowance-billable.json",
+      "requiredFieldCount": 14
+    },
+    {
+      "expenseType": "Meals Allowance (not Bill)",
+      "slug": "meals-allowance-not-bill",
+      "traits": [
+        "commonDetailOnly"
+      ],
+      "variableFragments": [],
+      "path": "templates/meals-allowance-not-bill.json",
+      "requiredFieldCount": 14
+    },
+    {
+      "expenseType": "Meals- Billable",
+      "slug": "meals-billable",
+      "traits": [
+        "attendees"
+      ],
+      "variableFragments": [
+        "attendeesExtension"
+      ],
+      "path": "templates/meals-billable.json",
+      "requiredFieldCount": 14
+    },
+    {
+      "expenseType": "Medical Services",
+      "slug": "medical-services",
+      "traits": [
+        "commonDetailOnly"
+      ],
+      "variableFragments": [],
+      "path": "templates/medical-services.json",
+      "requiredFieldCount": 14
+    },
+    {
+      "expenseType": "Membership",
+      "slug": "membership",
+      "traits": [
+        "commonDetailOnly"
+      ],
+      "variableFragments": [],
+      "path": "templates/membership.json",
+      "requiredFieldCount": 14
+    },
+    {
+      "expenseType": "Mtng, Entrtnmnt, Evnt - Int",
+      "slug": "mtng-entrtnmnt-evnt-int",
+      "traits": [
+        "commonDetailOnly"
+      ],
+      "variableFragments": [],
+      "path": "templates/mtng-entrtnmnt-evnt-int.json",
+      "requiredFieldCount": 14
+    },
+    {
+      "expenseType": "Other Partner Exp. No VAT",
+      "slug": "other-partner-exp-no-vat",
+      "traits": [
+        "commonDetailOnly"
+      ],
+      "variableFragments": [],
+      "path": "templates/other-partner-exp-no-vat.json",
+      "requiredFieldCount": 14
+    },
+    {
+      "expenseType": "Other Partner Expenses",
+      "slug": "other-partner-expenses",
+      "traits": [
+        "commonDetailOnly"
+      ],
+      "variableFragments": [],
+      "path": "templates/other-partner-expenses.json",
+      "requiredFieldCount": 14
+    },
+    {
+      "expenseType": "Pantry items",
+      "slug": "pantry-items",
+      "traits": [
+        "commonDetailOnly"
+      ],
+      "variableFragments": [],
+      "path": "templates/pantry-items.json",
+      "requiredFieldCount": 14
+    },
+    {
+      "expenseType": "Parking",
+      "slug": "parking",
+      "traits": [
+        "commonDetailOnly"
+      ],
+      "variableFragments": [],
+      "path": "templates/parking.json",
+      "requiredFieldCount": 14
+    },
+    {
+      "expenseType": "Postal charges",
+      "slug": "postal-charges",
+      "traits": [
+        "commonDetailOnly"
+      ],
+      "variableFragments": [],
+      "path": "templates/postal-charges.json",
+      "requiredFieldCount": 14
+    },
+    {
+      "expenseType": "Print Management Services",
+      "slug": "print-management-services",
+      "traits": [
+        "commonDetailOnly"
+      ],
+      "variableFragments": [],
+      "path": "templates/print-management-services.json",
+      "requiredFieldCount": 14
+    },
+    {
+      "expenseType": "Professional Exam Fees",
+      "slug": "professional-exam-fees",
+      "traits": [
+        "commonDetailOnly"
+      ],
+      "variableFragments": [],
+      "path": "templates/professional-exam-fees.json",
+      "requiredFieldCount": 14
+    },
+    {
+      "expenseType": "Public Transport Allowance",
+      "slug": "public-transport-allowance",
+      "traits": [
+        "carbonEmissionType"
+      ],
+      "variableFragments": [
+        "carbonExtension"
+      ],
+      "path": "templates/public-transport-allowance.json",
+      "requiredFieldCount": 15
+    },
+    {
+      "expenseType": "Sponsorship",
+      "slug": "sponsorship",
+      "traits": [
+        "commonDetailOnly"
+      ],
+      "variableFragments": [],
+      "path": "templates/sponsorship.json",
+      "requiredFieldCount": 14
+    },
+    {
+      "expenseType": "Telecom Expense",
+      "slug": "telecom-expense",
+      "traits": [
+        "commonDetailOnly"
+      ],
+      "variableFragments": [],
+      "path": "templates/telecom-expense.json",
+      "requiredFieldCount": 14
+    },
+    {
+      "expenseType": "Toll fees",
+      "slug": "toll-fees",
+      "traits": [
+        "commonDetailOnly"
+      ],
+      "variableFragments": [],
+      "path": "templates/toll-fees.json",
+      "requiredFieldCount": 14
+    },
+    {
+      "expenseType": "Training",
+      "slug": "training",
+      "traits": [
+        "commonDetailOnly"
+      ],
+      "variableFragments": [],
+      "path": "templates/training.json",
+      "requiredFieldCount": 14
+    },
+    {
+      "expenseType": "Utilities",
+      "slug": "utilities",
+      "traits": [
+        "commonDetailOnly"
+      ],
+      "variableFragments": [],
+      "path": "templates/utilities.json",
+      "requiredFieldCount": 14
+    }
+  ]
+}

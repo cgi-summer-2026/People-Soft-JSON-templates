@@ -1,0 +1,17 @@
+{
+  "schemaVersion": "expense-template-options.v1",
+  "generatedAt": "2026-06-16",
+  "values": [
+    "Petrol/ Gasoline",
+    "Diesel",
+    "Hybrid",
+    "Plug-in Hybrid Electric Vehicle",
+    "Battery Electric Vehicle",
+    "Natural Gas",
+    "Compressed Natural Gas",
+    "Liquefied Petroleum Gas",
+    "Biofuel Blend (Petrol)",
+    "Biofuel Blend (Diesel)",
+    "Hydrogen"
+  ]
+}

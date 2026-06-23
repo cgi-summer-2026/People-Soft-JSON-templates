@@ -1,0 +1,10 @@
+{
+  "schemaVersion": "expense-template-options.v1",
+  "generatedAt": "2026-06-16",
+  "values": [
+    "Economy",
+    "Premium Economy",
+    "Business",
+    "First"
+  ]
+}

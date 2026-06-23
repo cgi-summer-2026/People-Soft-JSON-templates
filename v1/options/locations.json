@@ -1,0 +1,1205 @@
+{
+  "schemaVersion": "expense-template-options.v1",
+  "generatedAt": "2026-06-05",
+  "sourceArtifacts": [
+    "portal-discovery/mapping-sessions/2026-06-05-real-portal/inventories/priority-expense-playwright-registry.json",
+    "portal-discovery/mapping-sessions/2026-06-05-real-portal/inventories/lookup-options-and-dialogs.json",
+    "portal-discovery/mapping-sessions/2026-06-05-real-portal/screens/expense-type-completion-matrix.md",
+    "portal-discovery/mapping-sessions/2026-06-05-real-portal/screens/lookup-options-and-dialogs.md"
+  ],
+  "count": 298,
+  "values": [
+    {
+      "code": "ABW",
+      "description": "Aruba"
+    },
+    {
+      "code": "AFG",
+      "description": "Afghanistan"
+    },
+    {
+      "code": "AGO",
+      "description": "Angola"
+    },
+    {
+      "code": "AIA",
+      "description": "Anguila"
+    },
+    {
+      "code": "ALB",
+      "description": "Albania"
+    },
+    {
+      "code": "AND",
+      "description": "Andorra"
+    },
+    {
+      "code": "ANT",
+      "description": "Netherlands Antilles"
+    },
+    {
+      "code": "ARE",
+      "description": "United Arab Emirates"
+    },
+    {
+      "code": "ARG",
+      "description": "Argentina"
+    },
+    {
+      "code": "ARM",
+      "description": "Armenia"
+    },
+    {
+      "code": "ASM",
+      "description": "American Samoa"
+    },
+    {
+      "code": "ATF",
+      "description": "French Southern Territories"
+    },
+    {
+      "code": "ATG",
+      "description": "Antigua and Barbuda"
+    },
+    {
+      "code": "AUS",
+      "description": "Australia"
+    },
+    {
+      "code": "AUT",
+      "description": "Austria"
+    },
+    {
+      "code": "AZE",
+      "description": "Azerbaijan"
+    },
+    {
+      "code": "BDI",
+      "description": "Burundi"
+    },
+    {
+      "code": "BEL",
+      "description": "Belgium"
+    },
+    {
+      "code": "BEN",
+      "description": "Benin"
+    },
+    {
+      "code": "BFA",
+      "description": "Burkina Faso"
+    },
+    {
+      "code": "BGD",
+      "description": "Bangladesh"
+    },
+    {
+      "code": "BGR",
+      "description": "Bulgaria"
+    },
+    {
+      "code": "BHR",
+      "description": "Bahrain"
+    },
+    {
+      "code": "BHS",
+      "description": "Bahamas"
+    },
+    {
+      "code": "BIH",
+      "description": "Bosnia and Herzegovina"
+    },
+    {
+      "code": "BLR",
+      "description": "India Bangalore"
+    },
+    {
+      "code": "BLZ",
+      "description": "Belize"
+    },
+    {
+      "code": "BMU",
+      "description": "Bermuda"
+    },
+    {
+      "code": "BOL",
+      "description": "Bolivia"
+    },
+    {
+      "code": "BRA",
+      "description": "Brazil"
+    },
+    {
+      "code": "BRB",
+      "description": "Barbados"
+    },
+    {
+      "code": "BRN",
+      "description": "Brunei Darussalam"
+    },
+    {
+      "code": "BTN",
+      "description": "Bhutan"
+    },
+    {
+      "code": "BWA",
+      "description": "Botswana"
+    },
+    {
+      "code": "CAF",
+      "description": "Central African Republic"
+    },
+    {
+      "code": "CANAB",
+      "description": "Canada Alberta"
+    },
+    {
+      "code": "CANBC",
+      "description": "Canada British Columbia"
+    },
+    {
+      "code": "CANMB",
+      "description": "Canada Manitoba"
+    },
+    {
+      "code": "CANNB",
+      "description": "Canada New Brunswick"
+    },
+    {
+      "code": "CANNL",
+      "description": "Canada Newfounland"
+    },
+    {
+      "code": "CANNS",
+      "description": "Canada Nova Scotia"
+    },
+    {
+      "code": "CANNT",
+      "description": "Canada Nothwest Territories"
+    },
+    {
+      "code": "CANNU",
+      "description": "Canada Nunavut"
+    },
+    {
+      "code": "CANON",
+      "description": "Canada Ontario"
+    },
+    {
+      "code": "CANPE",
+      "description": "Canada Prince Edward Island"
+    },
+    {
+      "code": "CANQC",
+      "description": "Canada Quebec"
+    },
+    {
+      "code": "CANSK",
+      "description": "Canada Saskatchewan"
+    },
+    {
+      "code": "CANYT",
+      "description": "Canada Yukon"
+    },
+    {
+      "code": "CCK",
+      "description": "Cocos (Keeling) Islands"
+    },
+    {
+      "code": "CHE",
+      "description": "Switzerland"
+    },
+    {
+      "code": "CHEN",
+      "description": "India Chennai"
+    },
+    {
+      "code": "CHL",
+      "description": "Chile"
+    },
+    {
+      "code": "CHN",
+      "description": "China"
+    },
+    {
+      "code": "CIV",
+      "description": "Cote d'Ivoire"
+    },
+    {
+      "code": "CMR",
+      "description": "Cameroon"
+    },
+    {
+      "code": "COG",
+      "description": "Congo"
+    },
+    {
+      "code": "COK",
+      "description": "Cook Islands"
+    },
+    {
+      "code": "COL",
+      "description": "Colombia"
+    },
+    {
+      "code": "COM",
+      "description": "Comoros"
+    },
+    {
+      "code": "CPV",
+      "description": "Cape Verde"
+    },
+    {
+      "code": "CRI",
+      "description": "Costa Rica"
+    },
+    {
+      "code": "CUB",
+      "description": "Cuba"
+    },
+    {
+      "code": "CXR",
+      "description": "Christmas Island"
+    },
+    {
+      "code": "CYM",
+      "description": "Cayman Islands"
+    },
+    {
+      "code": "CYP",
+      "description": "Cyprus"
+    },
+    {
+      "code": "CZE",
+      "description": "Czech Republic"
+    },
+    {
+      "code": "DEU",
+      "description": "Germany"
+    },
+    {
+      "code": "DJI",
+      "description": "Djibouti"
+    },
+    {
+      "code": "DMA",
+      "description": "Dominica"
+    },
+    {
+      "code": "DNK",
+      "description": "Denmark"
+    },
+    {
+      "code": "DOM",
+      "description": "Dominican Republic"
+    },
+    {
+      "code": "DZA",
+      "description": "Algeria"
+    },
+    {
+      "code": "ECU",
+      "description": "Ecuador"
+    },
+    {
+      "code": "EGY",
+      "description": "Egypt"
+    },
+    {
+      "code": "ERI",
+      "description": "Eritrea"
+    },
+    {
+      "code": "ESH",
+      "description": "Western Sahara"
+    },
+    {
+      "code": "ESP",
+      "description": "Spain"
+    },
+    {
+      "code": "EST",
+      "description": "Estonia"
+    },
+    {
+      "code": "ETH",
+      "description": "Ethiopia"
+    },
+    {
+      "code": "FIN",
+      "description": "Finland"
+    },
+    {
+      "code": "FJI",
+      "description": "Fiji"
+    },
+    {
+      "code": "FLK",
+      "description": "Falkland Islands (Malvinas)"
+    },
+    {
+      "code": "FRA",
+      "description": "France"
+    },
+    {
+      "code": "FRO",
+      "description": "Faeroe Islands"
+    },
+    {
+      "code": "FSM",
+      "description": "Micronesia, Federated States"
+    },
+    {
+      "code": "GAB",
+      "description": "Gabon"
+    },
+    {
+      "code": "GBR",
+      "description": "United Kingdom"
+    },
+    {
+      "code": "GEO",
+      "description": "Georgia"
+    },
+    {
+      "code": "GHA",
+      "description": "Ghana"
+    },
+    {
+      "code": "GIB",
+      "description": "Gibraltar"
+    },
+    {
+      "code": "GIN",
+      "description": "Guinea"
+    },
+    {
+      "code": "GLP",
+      "description": "Guadeloupe"
+    },
+    {
+      "code": "GMB",
+      "description": "Gambia"
+    },
+    {
+      "code": "GNB",
+      "description": "Guinea-Bissau"
+    },
+    {
+      "code": "GNQ",
+      "description": "Equatorial Guinea"
+    },
+    {
+      "code": "GRC",
+      "description": "Greece"
+    },
+    {
+      "code": "GRD",
+      "description": "Grenada"
+    },
+    {
+      "code": "GRL",
+      "description": "Greenland"
+    },
+    {
+      "code": "GTM",
+      "description": "Guatemala"
+    },
+    {
+      "code": "GUF",
+      "description": "French Guiana"
+    },
+    {
+      "code": "GUM",
+      "description": "Guam"
+    },
+    {
+      "code": "GUY",
+      "description": "Guyana"
+    },
+    {
+      "code": "HKG",
+      "description": "Hong Kong"
+    },
+    {
+      "code": "HND",
+      "description": "Honduras"
+    },
+    {
+      "code": "HRV",
+      "description": "Croatia"
+    },
+    {
+      "code": "HTI",
+      "description": "Haiti"
+    },
+    {
+      "code": "HUN",
+      "description": "Hungary"
+    },
+    {
+      "code": "HYDS",
+      "description": "India Hyderabad STPI"
+    },
+    {
+      "code": "HYDZ",
+      "description": "India Hyderabad SEZ"
+    },
+    {
+      "code": "IDN",
+      "description": "Indonesia"
+    },
+    {
+      "code": "IND",
+      "description": "India"
+    },
+    {
+      "code": "IOT",
+      "description": "British Indian Ocean Territory"
+    },
+    {
+      "code": "IRL",
+      "description": "Ireland"
+    },
+    {
+      "code": "IRN",
+      "description": "Iran (Islamic Republic Of)"
+    },
+    {
+      "code": "IRQ",
+      "description": "Iraq"
+    },
+    {
+      "code": "ISL",
+      "description": "Iceland"
+    },
+    {
+      "code": "ISR",
+      "description": "Israel"
+    },
+    {
+      "code": "ITA",
+      "description": "Italy"
+    },
+    {
+      "code": "JAM",
+      "description": "Jamaica"
+    },
+    {
+      "code": "JOR",
+      "description": "Jordan"
+    },
+    {
+      "code": "JPN",
+      "description": "Japan"
+    },
+    {
+      "code": "KAZ",
+      "description": "Kazakhstan"
+    },
+    {
+      "code": "KEN",
+      "description": "Kenya"
+    },
+    {
+      "code": "KGZ",
+      "description": "Kyrgyzstan"
+    },
+    {
+      "code": "KHM",
+      "description": "Cambodia"
+    },
+    {
+      "code": "KIR",
+      "description": "Kiribati"
+    },
+    {
+      "code": "KNA",
+      "description": "Saint Kitts and Nevis"
+    },
+    {
+      "code": "KOR",
+      "description": "Korea, Republic of"
+    },
+    {
+      "code": "KWT",
+      "description": "Kuwait"
+    },
+    {
+      "code": "LAO",
+      "description": "Lao People's Democratic Rep"
+    },
+    {
+      "code": "LBN",
+      "description": "Lebanon"
+    },
+    {
+      "code": "LBR",
+      "description": "Liberia"
+    },
+    {
+      "code": "LBY",
+      "description": "Libyan Arab Jamahiriya"
+    },
+    {
+      "code": "LCA",
+      "description": "Saint Lucia"
+    },
+    {
+      "code": "LIE",
+      "description": "Liechtenstein"
+    },
+    {
+      "code": "LKA",
+      "description": "Sri Lanka"
+    },
+    {
+      "code": "LSO",
+      "description": "Lesotho"
+    },
+    {
+      "code": "LTU",
+      "description": "Lithuania"
+    },
+    {
+      "code": "LUX",
+      "description": "Luxemburg"
+    },
+    {
+      "code": "LVA",
+      "description": "Latvia"
+    },
+    {
+      "code": "MAC",
+      "description": "Macao"
+    },
+    {
+      "code": "MAR",
+      "description": "Morocco"
+    },
+    {
+      "code": "MCO",
+      "description": "Monaco"
+    },
+    {
+      "code": "MDA",
+      "description": "Moldova, Republic of"
+    },
+    {
+      "code": "MDG",
+      "description": "Madagascar"
+    },
+    {
+      "code": "MDV",
+      "description": "Maldives"
+    },
+    {
+      "code": "MEX",
+      "description": "Mexico"
+    },
+    {
+      "code": "MHL",
+      "description": "Marshall Islands"
+    },
+    {
+      "code": "MKD",
+      "description": "Fmr Yugoslav Rep of Macedonia"
+    },
+    {
+      "code": "MLI",
+      "description": "Mali"
+    },
+    {
+      "code": "MLT",
+      "description": "Malta"
+    },
+    {
+      "code": "MMR",
+      "description": "Myanmar"
+    },
+    {
+      "code": "MNG",
+      "description": "Mongolia"
+    },
+    {
+      "code": "MNP",
+      "description": "Northern Mariana Islands"
+    },
+    {
+      "code": "MOZ",
+      "description": "Mozambique"
+    },
+    {
+      "code": "MRT",
+      "description": "Mauritania"
+    },
+    {
+      "code": "MSR",
+      "description": "Montserrat"
+    },
+    {
+      "code": "MTQ",
+      "description": "Martinique"
+    },
+    {
+      "code": "MUM",
+      "description": "India Mumbai"
+    },
+    {
+      "code": "MUS",
+      "description": "Mauritius"
+    },
+    {
+      "code": "MWI",
+      "description": "Malawi"
+    },
+    {
+      "code": "MYS",
+      "description": "Malaysia"
+    },
+    {
+      "code": "NAM",
+      "description": "Namibia"
+    },
+    {
+      "code": "NCL",
+      "description": "New Caledonia"
+    },
+    {
+      "code": "NER",
+      "description": "Niger"
+    },
+    {
+      "code": "NFK",
+      "description": "Norfolk Island"
+    },
+    {
+      "code": "NGA",
+      "description": "Nigeria"
+    },
+    {
+      "code": "NIC",
+      "description": "Nicaragua"
+    },
+    {
+      "code": "NIU",
+      "description": "Niue"
+    },
+    {
+      "code": "NLD",
+      "description": "Netherland"
+    },
+    {
+      "code": "NOR",
+      "description": "Norway"
+    },
+    {
+      "code": "NPL",
+      "description": "Nepal"
+    },
+    {
+      "code": "NRU",
+      "description": "Nauru"
+    },
+    {
+      "code": "NZL",
+      "description": "New Zealand"
+    },
+    {
+      "code": "OMN",
+      "description": "Oman"
+    },
+    {
+      "code": "PAK",
+      "description": "Pakistan"
+    },
+    {
+      "code": "PAN",
+      "description": "Panama"
+    },
+    {
+      "code": "PCN",
+      "description": "Pitcairn"
+    },
+    {
+      "code": "PER",
+      "description": "Peru"
+    },
+    {
+      "code": "PHL",
+      "description": "Philippine"
+    },
+    {
+      "code": "PLW",
+      "description": "Palau"
+    },
+    {
+      "code": "PNG",
+      "description": "Papua New Guinea"
+    },
+    {
+      "code": "POL",
+      "description": "Poland"
+    },
+    {
+      "code": "PRI",
+      "description": "Puerto Rico"
+    },
+    {
+      "code": "PRK",
+      "description": "Korea, Democratic People's Rep"
+    },
+    {
+      "code": "PRT",
+      "description": "Portugal"
+    },
+    {
+      "code": "PRY",
+      "description": "Paraguay"
+    },
+    {
+      "code": "PYF",
+      "description": "French Polynesia"
+    },
+    {
+      "code": "QAT",
+      "description": "Qatar"
+    },
+    {
+      "code": "REU",
+      "description": "Reunion"
+    },
+    {
+      "code": "ROU",
+      "description": "Romania"
+    },
+    {
+      "code": "RUS",
+      "description": "Russian Federation"
+    },
+    {
+      "code": "RWA",
+      "description": "Rwanda"
+    },
+    {
+      "code": "SAU",
+      "description": "Saudi Arabia"
+    },
+    {
+      "code": "SDN",
+      "description": "Sudan"
+    },
+    {
+      "code": "SEN",
+      "description": "Senegal"
+    },
+    {
+      "code": "SGP",
+      "description": "Singapore"
+    },
+    {
+      "code": "SHN",
+      "description": "Saint Helena"
+    },
+    {
+      "code": "SJM",
+      "description": "Svalbard and Jan Mayen"
+    },
+    {
+      "code": "SLB",
+      "description": "Solomon Islands"
+    },
+    {
+      "code": "SLE",
+      "description": "Sierra Leone"
+    },
+    {
+      "code": "SLV",
+      "description": "El Salvador"
+    },
+    {
+      "code": "SMR",
+      "description": "San Marino"
+    },
+    {
+      "code": "SOM",
+      "description": "Somalia"
+    },
+    {
+      "code": "SPM",
+      "description": "Saint Pierre and Miquelon"
+    },
+    {
+      "code": "SRB",
+      "description": "Serbia"
+    },
+    {
+      "code": "STP",
+      "description": "Sao Tome and Principe"
+    },
+    {
+      "code": "SUR",
+      "description": "Suriname"
+    },
+    {
+      "code": "SVK",
+      "description": "Slovakia"
+    },
+    {
+      "code": "SVN",
+      "description": "Slovenia"
+    },
+    {
+      "code": "SWE",
+      "description": "Sweden"
+    },
+    {
+      "code": "SWZ",
+      "description": "Swaziland"
+    },
+    {
+      "code": "SYC",
+      "description": "Seychelles"
+    },
+    {
+      "code": "SYR",
+      "description": "Syrian Arab Republic"
+    },
+    {
+      "code": "TCA",
+      "description": "Turks and Caicos Islands"
+    },
+    {
+      "code": "TCD",
+      "description": "Chad"
+    },
+    {
+      "code": "TGO",
+      "description": "Togo"
+    },
+    {
+      "code": "THA",
+      "description": "Thailand"
+    },
+    {
+      "code": "TJK",
+      "description": "Tajikistan"
+    },
+    {
+      "code": "TKL",
+      "description": "Tokelau"
+    },
+    {
+      "code": "TKM",
+      "description": "Turkmenistan"
+    },
+    {
+      "code": "TMP",
+      "description": "East Timor"
+    },
+    {
+      "code": "TON",
+      "description": "Tonga"
+    },
+    {
+      "code": "TTO",
+      "description": "Trinidad and Tobago"
+    },
+    {
+      "code": "TUN",
+      "description": "Tunisia"
+    },
+    {
+      "code": "TUR",
+      "description": "Turkey"
+    },
+    {
+      "code": "TUV",
+      "description": "Tuvalu"
+    },
+    {
+      "code": "TWN",
+      "description": "Taiwan, Province of China"
+    },
+    {
+      "code": "TZA",
+      "description": "Tanzania, United Republic of"
+    },
+    {
+      "code": "UGA",
+      "description": "Uganda"
+    },
+    {
+      "code": "UKR",
+      "description": "Ukraine"
+    },
+    {
+      "code": "URY",
+      "description": "Uruguay"
+    },
+    {
+      "code": "USAAK",
+      "description": "USA Alaska"
+    },
+    {
+      "code": "USAAL",
+      "description": "USA Alabama"
+    },
+    {
+      "code": "USAAR",
+      "description": "USA Arkansas"
+    },
+    {
+      "code": "USAAZ",
+      "description": "USA Arizona"
+    },
+    {
+      "code": "USACA",
+      "description": "USA California"
+    },
+    {
+      "code": "USACO",
+      "description": "USA Colorado"
+    },
+    {
+      "code": "USACT",
+      "description": "USA Connecticut"
+    },
+    {
+      "code": "USADE",
+      "description": "USA Delaware"
+    },
+    {
+      "code": "USAFL",
+      "description": "USA Florida"
+    },
+    {
+      "code": "USAGA",
+      "description": "USA Georgia"
+    },
+    {
+      "code": "USAHI",
+      "description": "USA Hawaii"
+    },
+    {
+      "code": "USAIA",
+      "description": "USA Iowa"
+    },
+    {
+      "code": "USAID",
+      "description": "USA Idaho"
+    },
+    {
+      "code": "USAIL",
+      "description": "USA Illinois"
+    },
+    {
+      "code": "USAIN",
+      "description": "USA Indiana"
+    },
+    {
+      "code": "USAKS",
+      "description": "USA Kansas"
+    },
+    {
+      "code": "USAKY",
+      "description": "USA Kentucky"
+    },
+    {
+      "code": "USALA",
+      "description": "USA Louisiana"
+    },
+    {
+      "code": "USAMA",
+      "description": "USA Massachusetts"
+    },
+    {
+      "code": "USAMD",
+      "description": "USA Maryland"
+    },
+    {
+      "code": "USAME",
+      "description": "USA Maine"
+    },
+    {
+      "code": "USAMI",
+      "description": "USA Michigan"
+    },
+    {
+      "code": "USAMN",
+      "description": "USA Minnesota"
+    },
+    {
+      "code": "USAMO",
+      "description": "USA Missouri"
+    },
+    {
+      "code": "USAMS",
+      "description": "USA Mississippi"
+    },
+    {
+      "code": "USAMT",
+      "description": "USA Montana"
+    },
+    {
+      "code": "USANC",
+      "description": "USA North Carolina"
+    },
+    {
+      "code": "USAND",
+      "description": "USA North Dakota"
+    },
+    {
+      "code": "USANE",
+      "description": "USA Nebraska"
+    },
+    {
+      "code": "USANH",
+      "description": "USA New Hampshire"
+    },
+    {
+      "code": "USANJ",
+      "description": "USA New Jersey"
+    },
+    {
+      "code": "USANM",
+      "description": "USA New Mexico"
+    },
+    {
+      "code": "USANV",
+      "description": "USA Nevada"
+    },
+    {
+      "code": "USANY",
+      "description": "USA New York"
+    },
+    {
+      "code": "USAOH",
+      "description": "USA Ohio"
+    },
+    {
+      "code": "USAOK",
+      "description": "USA Oklahoma"
+    },
+    {
+      "code": "USAOR",
+      "description": "USA Oregon"
+    },
+    {
+      "code": "USAPA",
+      "description": "USA Pennsylvania"
+    },
+    {
+      "code": "USAPR",
+      "description": "USA Puerto Rico"
+    },
+    {
+      "code": "USARI",
+      "description": "USA Rhode Island"
+    },
+    {
+      "code": "USASC",
+      "description": "USA South Carolina"
+    },
+    {
+      "code": "USASD",
+      "description": "USA South Dakota"
+    },
+    {
+      "code": "USATN",
+      "description": "USA Tennessee"
+    },
+    {
+      "code": "USATX",
+      "description": "USA Texas"
+    },
+    {
+      "code": "USAUT",
+      "description": "USA Utah"
+    },
+    {
+      "code": "USAVA",
+      "description": "USA Virginia"
+    },
+    {
+      "code": "USAVT",
+      "description": "USA Vermont"
+    },
+    {
+      "code": "USAWA",
+      "description": "USA Washington"
+    },
+    {
+      "code": "USAWI",
+      "description": "USA Wisconsin"
+    },
+    {
+      "code": "USAWV",
+      "description": "USA West Virginia"
+    },
+    {
+      "code": "USAWY",
+      "description": "USA Wyoming"
+    },
+    {
+      "code": "USDC",
+      "description": "USA Washington D.C."
+    },
+    {
+      "code": "UZB",
+      "description": "Uzbekistan"
+    },
+    {
+      "code": "VAT",
+      "description": "Holy See (Vatican City State)"
+    },
+    {
+      "code": "VCT",
+      "description": "St Vincent and the Grenadines"
+    },
+    {
+      "code": "VEN",
+      "description": "Venezuela"
+    },
+    {
+      "code": "VGB",
+      "description": "Virgin Islands (British)"
+    },
+    {
+      "code": "VIR",
+      "description": "Virgin Islands (U.S.)"
+    },
+    {
+      "code": "VNM",
+      "description": "Viet Nam"
+    },
+    {
+      "code": "VUT",
+      "description": "Vanuatu"
+    },
+    {
+      "code": "WLF",
+      "description": "Wallis and Futuna Islands"
+    },
+    {
+      "code": "WSM",
+      "description": "Samoa"
+    },
+    {
+      "code": "YEM",
+      "description": "Yemen"
+    },
+    {
+      "code": "YUG",
+      "description": "Yugoslavia"
+    },
+    {
+      "code": "ZAF",
+      "description": "South Africa"
+    },
+    {
+      "code": "ZMB",
+      "description": "Zambia"
+    }
+  ]
+}

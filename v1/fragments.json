@@ -1,0 +1,359 @@
+{
+  "schemaVersion": "expense-template-fragments.v1",
+  "generatedAt": "2026-06-05",
+  "sourceArtifacts": [
+    "portal-discovery/mapping-sessions/2026-06-05-real-portal/inventories/priority-expense-playwright-registry.json",
+    "portal-discovery/mapping-sessions/2026-06-05-real-portal/inventories/lookup-options-and-dialogs.json",
+    "portal-discovery/mapping-sessions/2026-06-05-real-portal/screens/expense-type-completion-matrix.md",
+    "portal-discovery/mapping-sessions/2026-06-05-real-portal/screens/lookup-options-and-dialogs.md"
+  ],
+  "fieldDefinitions": {
+    "report.businessPurpose": {
+      "key": "report.businessPurpose",
+      "label": "Business Purpose",
+      "dataPath": "report.businessPurpose",
+      "valueType": "enum",
+      "required": true,
+      "recommended": false,
+      "defaultValue": "-Expense Report",
+      "optionsRef": "../options/business-purposes.json",
+      "portalFieldKey": "header.businessPurpose",
+      "notes": "Portal select id EX_SHEET_HDR_BUSINESS_PURPOSE."
+    },
+    "report.description": {
+      "key": "report.description",
+      "label": "Report Description",
+      "dataPath": "report.description",
+      "valueType": "string",
+      "required": true,
+      "recommended": false,
+      "portalFieldKey": "header.reportDescription",
+      "sourceHint": "User-entered report-level summary, or generated from receipt batch."
+    },
+    "report.defaultLocation": {
+      "key": "report.defaultLocation",
+      "label": "Default Location",
+      "dataPath": "report.defaultLocation",
+      "valueType": "locationCodeOrDescription",
+      "required": true,
+      "recommended": false,
+      "optionsRef": "../options/locations.json",
+      "portalFieldKey": "header.defaultLocation",
+      "notes": "Can be typed or selected via PeopleSoft lookup."
+    },
+    "expense.date": {
+      "key": "expense.date",
+      "label": "Date",
+      "dataPath": "expense.date",
+      "valueType": "date",
+      "required": true,
+      "recommended": false,
+      "format": "MM/DD/YYYY",
+      "portalFieldKey": "line.date",
+      "sourceHint": "Receipt transaction date."
+    },
+    "expense.expenseType": {
+      "key": "expense.expenseType",
+      "label": "Expense Type",
+      "dataPath": "expense.expenseType",
+      "valueType": "enum",
+      "required": true,
+      "recommended": false,
+      "optionsRef": "../options/expense-types.json",
+      "portalFieldKey": "line.expenseType",
+      "notes": "Set to this template's expenseType by default."
+    },
+    "expense.description": {
+      "key": "expense.description",
+      "label": "Description",
+      "dataPath": "expense.description",
+      "valueType": "string",
+      "required": true,
+      "recommended": false,
+      "maxLength": 254,
+      "portalFieldKey": "line.description",
+      "sourceHint": "Merchant, trip purpose, event name, or user-entered description."
+    },
+    "expense.paymentType": {
+      "key": "expense.paymentType",
+      "label": "Payment Type",
+      "dataPath": "expense.paymentType",
+      "valueType": "enum",
+      "required": true,
+      "recommended": false,
+      "optionsRef": "../options/payment-types.json",
+      "portalFieldKey": "line.paymentType"
+    },
+    "expense.amount": {
+      "key": "expense.amount",
+      "label": "Amount",
+      "dataPath": "expense.amount",
+      "valueType": "decimal",
+      "required": true,
+      "recommended": false,
+      "portalFieldKey": "line.amount",
+      "sourceHint": "Receipt total for the selected expense line."
+    },
+    "expense.currency": {
+      "key": "expense.currency",
+      "label": "Currency",
+      "dataPath": "expense.currency",
+      "valueType": "currencyCode",
+      "required": true,
+      "recommended": false,
+      "defaultValue": "CAD",
+      "optionsRef": "../options/currencies.json",
+      "portalFieldKey": "line.currency"
+    },
+    "details.billingType": {
+      "key": "details.billingType",
+      "label": "Billing Type",
+      "dataPath": "details.billingType",
+      "valueType": "enum",
+      "required": true,
+      "recommended": false,
+      "optionsRef": "../options/billing-types.json",
+      "portalFieldKey": "detail.billingType"
+    },
+    "details.location": {
+      "key": "details.location",
+      "label": "Location",
+      "dataPath": "details.location",
+      "valueType": "locationCodeOrDescription",
+      "required": true,
+      "recommended": false,
+      "optionsRef": "../options/locations.json",
+      "portalFieldKey": "detail.location"
+    },
+    "details.artificialIntelligence": {
+      "key": "details.artificialIntelligence",
+      "label": "Artificial Intelligence",
+      "dataPath": "details.artificialIntelligence",
+      "valueType": "enum",
+      "required": true,
+      "recommended": false,
+      "defaultValue": "No",
+      "optionsRef": "../options/yes-no.json",
+      "portalFieldKey": "detail.artificialIntelligence"
+    },
+    "details.businessDevelopment": {
+      "key": "details.businessDevelopment",
+      "label": "Business Development",
+      "dataPath": "details.businessDevelopment",
+      "valueType": "enum",
+      "required": true,
+      "recommended": false,
+      "defaultValue": "No",
+      "optionsRef": "../options/yes-no.json",
+      "portalFieldKey": "detail.businessDevelopment"
+    },
+    "details.exchangeRate": {
+      "key": "details.exchangeRate",
+      "label": "Exchange Rate",
+      "dataPath": "details.exchangeRate",
+      "valueType": "decimal",
+      "required": true,
+      "recommended": false,
+      "defaultValue": "1.00000000",
+      "portalFieldKey": "detail.exchangeRate"
+    },
+    "flags.defaultRate": {
+      "key": "flags.defaultRate",
+      "label": "Default Rate",
+      "dataPath": "flags.defaultRate",
+      "valueType": "boolean",
+      "required": false,
+      "recommended": false,
+      "defaultValue": true,
+      "portalFieldKey": "vat.defaultRate"
+    },
+    "flags.nonReimbursable": {
+      "key": "flags.nonReimbursable",
+      "label": "Non-Reimbursable",
+      "dataPath": "flags.nonReimbursable",
+      "valueType": "boolean",
+      "required": false,
+      "recommended": false,
+      "defaultValue": false,
+      "portalFieldKey": "detail.nonReimbursable"
+    },
+    "flags.noReceipt": {
+      "key": "flags.noReceipt",
+      "label": "No Receipt",
+      "dataPath": "flags.noReceipt",
+      "valueType": "boolean",
+      "required": false,
+      "recommended": false,
+      "defaultValue": false,
+      "portalFieldKey": "detail.noReceipt"
+    },
+    "flags.noVatReceipt": {
+      "key": "flags.noVatReceipt",
+      "label": "No VAT Receipt",
+      "dataPath": "flags.noVatReceipt",
+      "valueType": "boolean",
+      "required": false,
+      "recommended": false,
+      "defaultValue": false,
+      "portalFieldKey": "detail.noVatReceipt"
+    },
+    "flags.taxableBenefit": {
+      "key": "flags.taxableBenefit",
+      "label": "Taxable Benefit",
+      "dataPath": "flags.taxableBenefit",
+      "valueType": "boolean",
+      "required": false,
+      "recommended": false,
+      "defaultValue": false,
+      "portalFieldKey": "detail.taxableBenefit"
+    },
+    "tax.overrideVatAmount": {
+      "key": "tax.overrideVatAmount",
+      "label": "Override VAT",
+      "dataPath": "tax.overrideVatAmount",
+      "valueType": "decimal",
+      "required": false,
+      "recommended": false,
+      "portalFieldKey": "vat.overrideVat"
+    },
+    "attachments.receiptFiles": {
+      "key": "attachments.receiptFiles",
+      "label": "Receipt Files",
+      "dataPath": "attachments.receiptFiles",
+      "valueType": "array:fileReference",
+      "required": false,
+      "recommended": true,
+      "portalActionKey": "header.attachments",
+      "notes": "Portal upload was mapped but not exercised. No file is uploaded without explicit user action."
+    },
+    "accounting.project": {
+      "key": "accounting.project",
+      "label": "Project",
+      "dataPath": "accounting.project",
+      "valueType": "string",
+      "required": false,
+      "recommended": false,
+      "portalFieldKey": "accounting.project"
+    },
+    "accounting.activity": {
+      "key": "accounting.activity",
+      "label": "Activity",
+      "dataPath": "accounting.activity",
+      "valueType": "string",
+      "required": false,
+      "recommended": false,
+      "portalFieldKey": "accounting.activity"
+    },
+    "carbon.emissionType": {
+      "key": "carbon.emissionType",
+      "label": "Carbon Emission Type",
+      "dataPath": "carbon.emissionType",
+      "valueType": "string",
+      "required": true,
+      "recommended": false,
+      "portalFieldKey": "carbon.emissionType",
+      "captureStatus": "selector-captured-options-not-captured",
+      "notes": "Lookup trigger was mapped; allowed option list still needs a focused capture."
+    },
+    "mileage.kilometers": {
+      "key": "mileage.kilometers",
+      "label": "Kilometers",
+      "dataPath": "mileage.kilometers",
+      "valueType": "decimal",
+      "required": true,
+      "recommended": false,
+      "portalFieldKey": "mileage.kilometers"
+    },
+    "hotel.numberOfNights": {
+      "key": "hotel.numberOfNights",
+      "label": "Number of Nights",
+      "dataPath": "hotel.numberOfNights",
+      "valueType": "integer",
+      "required": true,
+      "recommended": false,
+      "min": 0,
+      "portalFieldKey": "hotel.numberOfNights"
+    },
+    "hotel.itemization": {
+      "key": "hotel.itemization",
+      "label": "Hotel Itemization",
+      "dataPath": "hotel.itemization",
+      "valueType": "object",
+      "required": false,
+      "recommended": false,
+      "portalActionKey": "hotel.itemizeHotelBill",
+      "notes": "Optional wizard data; base Hotel/Lodging line exposes number of nights even without itemization."
+    },
+    "attendees.list": {
+      "key": "attendees",
+      "label": "Attendees",
+      "dataPath": "attendees",
+      "valueType": "array:attendee",
+      "required": false,
+      "recommended": false,
+      "portalActionKey": "meals.attendees",
+      "notes": "Meals attendee modal defaults the current employee; user may add external/internal attendees when needed."
+    }
+  },
+  "fragments": {
+    "staticEveryExpenseType": {
+      "description": "Fields observed across every mapped expense type. Required flags are based on visible PeopleSoft hints and captured field shape, not final server-side validation.",
+      "fieldKeys": [
+        "report.businessPurpose",
+        "report.description",
+        "report.defaultLocation",
+        "expense.date",
+        "expense.expenseType",
+        "expense.description",
+        "expense.paymentType",
+        "expense.amount",
+        "expense.currency",
+        "details.billingType",
+        "details.location",
+        "details.artificialIntelligence",
+        "details.businessDevelopment",
+        "details.exchangeRate",
+        "flags.defaultRate",
+        "flags.nonReimbursable",
+        "flags.noReceipt",
+        "flags.noVatReceipt",
+        "flags.taxableBenefit",
+        "tax.overrideVatAmount",
+        "attachments.receiptFiles",
+        "accounting.project",
+        "accounting.activity"
+      ]
+    },
+    "carbonExtension": {
+      "description": "Adds Carbon Emission Type.",
+      "fieldKeys": [
+        "carbon.emissionType"
+      ]
+    },
+    "mileageExtension": {
+      "description": "Adds Kilometers and relabels the shared Location field as Destination Location.",
+      "fieldKeys": [
+        "mileage.kilometers"
+      ],
+      "fieldOverrides": {
+        "details.location": {
+          "label": "Destination Location",
+          "dataPath": "details.destinationLocation"
+        }
+      }
+    },
+    "hotelExtension": {
+      "description": "Adds Number of Nights and optional hotel itemization wizard data.",
+      "fieldKeys": [
+        "hotel.numberOfNights",
+        "hotel.itemization"
+      ]
+    },
+    "attendeesExtension": {
+      "description": "Adds optional attendee list for meal-style expense types.",
+      "fieldKeys": [
+        "attendees.list"
+      ]
+    }
+  }
+}
