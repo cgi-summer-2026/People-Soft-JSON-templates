@@ -268,7 +268,10 @@
         "required": true,
         "recommended": false,
         "portalFieldKey": "carbon.emissionType",
-        "optionsRef": "../options/carbon-emission-types-airfare.json"
+        "optionsRef": "../options/carbon-emission-types-airfare.json",
+        "captureStatus": "captured",
+        "notes": "Lookup options are context-specific by expense type and were captured from the real PeopleSoft Carbon Emission Type prompt on 2026-06-26.",
+        "defaultValue": "Economy"
       }
     ]
   },
@@ -311,7 +314,7 @@
       "activity": null
     },
     "carbon": {
-      "emissionType": null
+      "emissionType": "Economy"
     }
   },
   "automationHints": {

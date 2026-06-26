@@ -248,12 +248,13 @@
       "key": "carbon.emissionType",
       "label": "Carbon Emission Type",
       "dataPath": "carbon.emissionType",
-      "valueType": "string",
+      "valueType": "enum",
       "required": true,
       "recommended": false,
       "portalFieldKey": "carbon.emissionType",
-      "captureStatus": "selector-captured-options-not-captured",
-      "notes": "Lookup trigger was mapped; allowed option list still needs a focused capture."
+      "captureStatus": "captured",
+      "notes": "Lookup options are context-specific by expense type and were captured from the real PeopleSoft Carbon Emission Type prompt on 2026-06-26.",
+      "optionsRef": "../options/carbon-emission-types-vehicle.json"
     },
     "mileage.kilometers": {
       "key": "mileage.kilometers",

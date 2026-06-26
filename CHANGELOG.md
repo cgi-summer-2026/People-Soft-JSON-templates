@@ -1,5 +1,10 @@
 # Changelog
 
+## Unreleased
+
+- Added context-specific Carbon Emission Type defaults and option references for airfare, vehicle/fuel, and public transport expense types.
+- Added public/land transport Carbon Emission Type options captured from PeopleSoft on 2026-06-26.
+
 ## v1.0.0
 
 - Initial extraction of `v1/` PeopleSoft expense templates from Receipt-Automation-Agent (`schemas/expense-templates/v1`).

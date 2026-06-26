@@ -1,0 +1,14 @@
+{
+  "schemaVersion": "expense-template-options.v1",
+  "generatedAt": "2026-06-26",
+  "count": 7,
+  "values": [
+    "Bus",
+    "Metro, Light Rail, TRAM",
+    "Taxi",
+    "Train",
+    "Hired/ Rental Bike",
+    "Hired/ Rental e-bike",
+    "Hired/ Rental e-scooter"
+  ]
+}
